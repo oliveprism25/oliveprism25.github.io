@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大a和韩日美不是一个档次_股市投资观察_大盘趋势与板块机会</title>
+<meta name="description" content="大a和韩日美不是一个档次，聚焦A股与韩日美股市的结构差异、估值逻辑与投资节奏，提供大盘趋势观察、板块机会解析与实用投资参考。">
+<meta name="keywords" content="大a和韩日美不是一个档次,A股,韩日美股市,大盘趋势,板块机会,投资观察">
+<meta name="author" content="格局观市">
+<meta name="theme-color" content="#0f3d63">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d63;
+  --brand-2:#1d6fa5;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e2;
+  --ink:#1b2530;
+  --ink-2:#3f4d5c;
+  --line:#dfe6ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#2c8a63;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,61,99,.08);
+  --shadow-lift:0 14px 34px rgba(15,61,99,.16);
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid rgba(232,163,61,.75);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo span.txt{max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:42px;align-items:center;justify-content:center;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.header-cta{
+  display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;
+  padding:9px 16px;border-radius:999px;font-size:.88rem;font-weight:700;white-space:nowrap;
+  transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -8%,rgba(29,111,165,.28),transparent 62%),
+    linear-gradient(150deg,#0b2f4d 0%,#0f3d63 45%,#14496f 100%);
+  color:#eaf3fa;
+  padding:64px 0 56px;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(255,255,255,.14);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  background:rgba(232,163,61,.18);color:#ffd490;border:1px solid rgba(232,163,61,.4);
+  padding:5px 12px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{color:#fff;font-size:clamp(1.55rem,3.6vw,2.5rem);margin-bottom:16px;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd490;}
+.hero p.lead{color:#c6dbea;font-size:1.02rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1c04;}
+.btn-primary:hover{background:#f2b358;color:#241701;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.35);}
+.btn-ghost{background:transparent;color:#eaf3fa;border-color:rgba(234,243,250,.45);}
+.btn-ghost:hover{background:rgba(234,243,250,.12);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#ffd490;line-height:1.2;}
+.hero-stats div span{font-size:.8rem;color:#a9c6da;}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h2{color:#fff;font-size:1.02rem;margin-bottom:14px;letter-spacing:.5px;}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.quote-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;padding:9px 12px;font-size:.88rem;
+}
+.quote-list .name{color:#dce9f2;font-weight:600;}
+.quote-list .tag{font-size:.72rem;padding:2px 8px;border-radius:999px;background:rgba(232,163,61,.22);color:#ffd490;}
+.quote-list .tag.down{background:rgba(120,190,255,.16);color:#a8d4ff;}
+
+/* Sections */
+section.block{padding:58px 0;}
+section.block:nth-of-type(even){background:#fff;}
+.section-head{max-width:760px;margin-bottom:30px;}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+  text-transform:uppercase;display:block;margin-bottom:8px;
+}
+.section-head h2{font-size:clamp(1.28rem,2.6vw,1.75rem);}
+.section-head p{font-size:.96rem;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lift);border-color:#c7d8e8;}
+.card h3{font-size:1.05rem;margin-bottom:8px;}
+.card p{font-size:.9rem;margin-bottom:0;}
+.card .meta{font-size:.76rem;color:#7a8b9b;margin-bottom:10px;letter-spacing:.4px;}
+.card .pill{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:var(--accent-soft);border-radius:999px;padding:3px 10px;margin-bottom:12px;align-self:flex-start;
+}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:14px;aspect-ratio:16/10;background:#eef3f8;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.05);}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:24px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 15px;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:1 1 220px;max-width:320px;}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,111,165,.16);}
+.search-box svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:#8397a8;stroke-width:2;}
+.empty-hint{display:none;text-align:center;padding:30px 10px;color:#7a8b9b;font-size:.92rem;}
+.empty-hint.show{display:block;}
+
+/* Article list */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.article:hover{border-color:#c7d8e8;box-shadow:var(--shadow);transform:translateY(-3px);}
+.article h3{font-size:1rem;margin-bottom:6px;}
+.article p{font-size:.88rem;margin-bottom:12px;}
+.article .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.78rem;color:#7a8b9b;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 12px;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#a8680a;background:var(--accent-soft);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8680a;font-weight:700;}
+.like-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;}
+.like-btn.liked svg{fill:currentColor;}
+
+/* Compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:680px;font-size:.88rem;}
+caption{text-align:left;padding:16px 18px 10px;font-weight:700;color:var(--brand);font-size:.95rem;}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+thead th{background:#f0f6fb;color:var(--brand);font-size:.84rem;letter-spacing:.4px;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fafcfe;}
+td strong{color:var(--ink);}
+
+/* Timeline */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:2px;background:linear-gradient(var(--brand-2),#cfe1ef);}
+.timeline li{position:relative;padding-bottom:22px;}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:.98rem;margin-bottom:4px;}
+.timeline p{font-size:.88rem;margin-bottom:0;}
+
+/* FAQ */
+.faq{max-width:880px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:border-color .2s;}
+.faq-item:hover{border-color:#c7d8e8;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:16px 18px;background:none;border:none;cursor:pointer;font-family:inherit;
+  font-size:.96rem;font-weight:700;color:var(--ink);text-align:left;
+}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:#a8680a;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a .inner{padding:0 18px 18px;font-size:.9rem;color:var(--ink-2);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f3d63,#1d6fa5);color:#eaf3fa;border-radius:18px;
+  padding:38px 30px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;
+  box-shadow:var(--shadow-lift);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.2rem,2.4vw,1.55rem);margin-bottom:8px;}
+.cta-band p{color:#c6dbea;margin:0;font-size:.94rem;max-width:44em;}
+
+/* Footer */
+.site-footer{background:#0b2337;color:#b9cddb;padding:52px 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:30px;}
+.site-footer h3{color:#eaf3fa;font-size:.92rem;letter-spacing:1px;margin-bottom:14px;}
+.site-footer p{color:#9db4c4;font-size:.86rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.86rem;}
+.site-footer a{color:#b9cddb;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#8099ab;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:0 12px 30px rgba(11,35,55,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,40,.55);display:none;place-items:center;
+  padding:20px;z-index:400;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(9,26,40,.4);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.1rem;margin-bottom:10px;}
+.modal p{font-size:.9rem;}
+.modal-close{
+  float:right;border:none;background:#eef3f8;width:32px;height:32px;border-radius:50%;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);line-height:1;
+}
+.modal-field{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;margin-bottom:12px;}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:6px;}
+
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(11,35,55,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+.to-top svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.4;}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .article-list{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 28px rgba(15,61,99,.12);display:none;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:8px 14px 16px;}
+  nav.main-nav a{padding:12px 10px;border-radius:8px;font-size:.95rem;}
+  .header-cta{display:none;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:44px 0 40px;}
+  .hero-stats{gap:18px;}
+  .cta-band{grid-template-columns:1fr;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section-head{margin-bottom:22px;}
+  section.block{padding:42px 0;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="大a和韩日美不是一个档次 首页">
+      <span class="mark" aria-hidden="true">A</span>
+      <span class="txt">大a和韩日美不是一个档次</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#diff">格局差异</a></li>
+        <li><a href="#compare">市场对照</a></li>
+        <li><a href="#insight">观察笔记</a></li>
+        <li><a href="#timeline">年度脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#insight">阅读观察</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">市场格局观察 · 2026</span>
+        <h1>大a和韩日美不是一个档次：先看懂<em>结构差异</em>，再谈投资节奏</h1>
+        <p class="lead">“大a和韩日美不是一个档次”这句话，常被当成情绪表达，其实背后是市场结构、投资者构成、估值体系与产业重心的差异。把差异看清楚，才能理解A股为什么走出独立节奏，也才能在板块轮动中找到自己的位置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diff">看差异拆解</a>
+          <a class="btn btn-ghost" href="#compare">对照市场数据</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 大维度</strong><span>结构 · 估值 · 资金 · 产业</span></div>
+          <div><strong>6 个板块</strong><span>消化不同风格资金</span></div>
+          <div><strong>12 条笔记</strong><span>持续更新的观察记录</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="heroCardTitle">
+        <h2 id="heroCardTitle">今日市场风格速览</h2>
+        <ul class="quote-list">
+          <li><span class="name">大盘价值</span><span class="tag">资金关注</span></li>
+          <li><span class="name">科技成长</span><span class="tag">波动放大</span></li>
+          <li><span class="name">高股息红利</span><span class="tag">稳健</span></li>
+          <li><span class="name">消费复苏</span><span class="tag down">观察中</span></li>
+          <li><span class="name">出口制造</span><span class="tag">韧性</span></li>
+        </ul>
+        <p style="margin:14px 0 0;font-size:.8rem;color:#a9c6da;">以上为风格观察示意，用于说明A股与韩日美市场的节奏差异，不构成任何投资建议。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 差异 -->
+  <section class="block" id="diff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Structural Difference</span>
+        <h2>为什么说大a和韩日美不是一个档次</h2>
+        <p>“不是一个档次”并非高低评判，而是提醒：A股与韩国、日本、美国市场本就处在不同的发育阶段和运行逻辑里。用同一把尺子衡量，容易得出错误结论。以下四个维度，是理解这句话的核心。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="pill">投资者结构</span>
+          <h3>散户占比高，情绪传导快</h3>
+          <p>A股个人投资者交易活跃，热点扩散速度快、板块切换频繁；韩日美市场则以机构与长期资金为主，定价更依赖盈利预期与利率环境。结构差异直接决定了波动形态的不同。</p>
+        </article>
+        <article class="card">
+          <span class="pill">估值体系</span>
+          <h3>估值锚点各有侧重</h3>
+          <p>美股看重成长性与回购能力，日股重视治理改善与股东回报，韩股受半导体周期影响明显。A股的估值锚更偏向政策预期与产业景气，行业间估值分化也更剧烈。</p>
+        </article>
+        <article class="card">
+          <span class="pill">产业重心</span>
+          <h3>产业叙事不同步</h3>
+          <p>A股的产业叙事围绕制造升级、内需修复与科技自主展开；韩日美则各有主导产业周期。产业重心的差异，让同一则全球新闻在不同市场得到完全不同的解读与定价。</p>
+        </article>
+        <article class="card">
+          <span class="pill">资金节奏</span>
+          <h3>增量资金决定风格</h3>
+          <p>当增量资金以中长期配置为主时，红利与龙头更受青睐；当交易型资金活跃时，题材与中小盘弹性更大。理解资金节奏，比单纯比较指数点位更有意义。</p>
+        </article>
+        <article class="card">
+          <span class="pill">政策环境</span>
+          <h3>制度变量影响预期</h3>
+          <p>制度与政策的边际变化，会显著改变市场风险偏好。A股对政策信号的敏感度更高，这也是它经常走出独立行情的重要原因，需要在分析框架中单独留出权重。</p>
+        </article>
+        <article class="card">
+          <span class="pill">投资者行为</span>
+          <h3>持有周期差异明显</h3>
+          <p>不同市场的平均持有周期差异很大，直接影响换手率与波动率。长钱看重现金流与分红，短钱看重弹性与题材，两类资金共存时，市场会呈现明显的结构行情。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 对照表 -->
+  <section class="block" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Market Comparison</span>
+        <h2>市场对照：把差异放进同一张表里</h2>
+        <p>把A股与韩日美市场放到同一张对照表中，差异会变得直观。需要注意，下表是分析框架的示意表达，用来帮助理解逻辑，而不是精确的数据披露。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>A股与韩日美市场特征对照（分析框架示意）</caption>
+          <thead>
+            <tr>
+              <th scope="col">观察维度</th>
+              <th scope="col">A股</th>
+              <th scope="col">韩国市场</th>
+              <th scope="col">日本市场</th>
+              <th scope="col">美国市场</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">主导资金</th>
+              <td><strong>个人与机构并存</strong>，交易活跃</td>
+              <td>机构与外资影响显著</td>
+              <td>长期资金与外资并重</td>
+              <td>机构与被动资金主导</td>
+            </tr>
+            <tr>
+              <th scope="row">估值锚</th>
+              <td>政策预期 + 产业景气</td>
+              <td>半导体周期</td>
+              <td>治理改善 + 股东回报</td>
+              <td>成长性 + 回购能力</td>
+            </tr>
+            <tr>
+              <th scope="row">波动特征</th>
+              <td>板块轮动快，结构分化明显</td>
+              <td>周期属性强，弹性较大</td>
+              <td>相对平稳，重视分红</td>
+              <td>趋势性强，龙头集中</td>
+            </tr>
+            <tr>
+              <th scope="row">产业重心</th>
+              <td>制造升级、内需、科技自主</td>
+              <td>半导体、电子、汽车</td>
+              <td>高端制造、消费、金融</td>
+              <td>科技平台、医药、金融</td>
+            </tr>
+            <tr>
+              <th scope="row">投资节奏</th>
+              <td>政策窗口 + 业绩窗口交替</td>
+              <td>跟随全球科技周期</td>
+              <td>偏中长期的配置节奏</td>
+              <td>利率与盈利双轮驱动</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:18px;font-size:.86rem;">从表格可以看出，“大a和韩日美不是一个档次”更像是一种结构性判断：不同市场的资金、产业与制度变量各自独立，简单对标点位或涨幅，往往忽略了背后的定价机制。</p>
+    </div>
+  </section>
+
+  <!-- 观察笔记 + 筛选 -->
+  <section class="block" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Observation Notes</span>
+        <h2>观察笔记：围绕大a和韩日美不是一个档次的持续记录</h2>
+        <p>以下笔记按板块归类，可筛选、可搜索、可点赞收藏。每一条都围绕同一主题展开：理解A股的独立性，比追逐短期涨跌更重要。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按板块筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="结构" type="button">结构差异</button>
+          <button class="chip" data-filter="资金" type="button">资金节奏</button>
+          <button class="chip" data-filter="产业" type="button">产业叙事</button>
+          <button class="chip" data-filter="估值" type="button">估值逻辑</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label class="sr-only" for="noteSearch">搜索观察笔记</label>
+          <input type="search" id="noteSearch" placeholder="搜索笔记关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="article-list" id="noteList">
+        <article class="article" data-cat="结构" data-text="a股 结构 独立 投资者 定价">
+          <h3>A股为何常走出独立节奏</h3>
+          <p>当海外市场因利率预期波动时，A股更关注内部政策与产业景气。这种“不同步”不是缺陷，而是投资者结构与定价锚差异的自然结果。</p>
+          <div class="foot">
+            <span>结构差异 · 阅读 3 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="42">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">42</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="资金" data-text="资金 增量 红利 龙头 配置">
+          <h3>增量资金决定风格偏向</h3>
+          <p>长钱进场时，红利与龙头更稳；交易型资金活跃时，中小盘弹性更强。观察资金属性，比猜测指数点位更有实操价值。</p>
+          <div class="foot">
+            <span>资金节奏 · 阅读 4 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="37">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">37</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="产业" data-text="产业 制造 升级 科技 自主 叙事">
+          <h3>产业叙事不同，定价自然不同</h3>
+          <p>同一则全球科技新闻，在A股可能对应自主可控，在韩股对应半导体周期，在美股对应平台增长。产业重心的差异，是定价分化的根源。</p>
+          <div class="foot">
+            <span>产业叙事 · 阅读 5 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="51">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">51</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="估值" data-text="估值 分化 政策 预期 景气">
+          <h3>估值分化是常态，不是异常</h3>
+          <p>A股行业间估值分化明显，原因在于政策预期与景气度的传导速度不同。理解分化，才能理解为什么指数涨而个股体验差异巨大。</p>
+          <div class="foot">
+            <span>估值逻辑 · 阅读 4 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="29">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">29</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="结构" data-text="结构 换手 持有 周期 波动">
+          <h3>持有周期差异带来的波动差异</h3>
+          <p>换手率高的市场更容易出现快速轮动，持有周期长的市场则更在意现金流。两种生态并存时，投资者需要先明确自己属于哪一类。</p>
+          <div class="foot">
+            <span>结构差异 · 阅读 3 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="24">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">24</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="资金" data-text="资金 外资 配置 节奏 窗口">
+          <h3>配置窗口往往先于情绪回暖</h3>
+          <p>资金的再配置通常早于市场情绪修复。观察成交量与结构的边际变化，比追逐单日涨跌更能提前感知风格切换。</p>
+          <div class="foot">
+            <span>资金节奏 · 阅读 4 分钟</span>
+            <button class="like-btn" type="button" aria-pressed="false" data-count="33">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.5 12 20 12 20z"/></svg>
+              <span class="like-num">33</span>
+            </button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的笔记，试试其他关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 年度脉络 -->
+  <section class="block" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>年度脉络：围绕主题的四段观察</h2>
+        <p>把“大a和韩日美不是一个档次”放回时间里，会看到一条清晰的线索：差异被反复讨论、被重新理解，最终沉淀为更成熟的观察框架。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>年初 · 差异被热议</h3>
+            <p>市场围绕指数表现展开讨论，“档次”成为高频词。此时更需要的，是回到结构层面看资金来源与产业分布。</p>
+          </li>
+          <li>
+            <h3>春季 · 结构行情展开</h3>
+            <p>板块轮动加快，红利与成长交替表现。投资者逐渐意识到，单一对标海外市场的做法参考价值有限。</p>
+          </li>
+        </ol>
+        <ol class="timeline">
+          <li>
+            <h3>年中 · 定价逻辑回归</h3>
+            <p>讨论焦点从“谁更强”转向“为什么不同”。估值锚与资金属性的分析，开始成为主流观察方法。</p>
+          </li>
+          <li>
+            <h3>年末 · 框架趋于稳定</h3>
+            <p>更多投资者接受差异化视角，把A股当作独立市场来研究，而不是简单地与韩日美市场做横向攀比。</p>
+          </li>
+        </ol>
+      </div>
+      <div class="cta-band" style="margin-top:34px;">
+        <div>
+          <h2>把差异理解透，比争论高低更有价值</h2>
+          <p>“大a和韩日美不是一个档次”这句话，真正的价值在于提醒我们用差异化的框架看市场。收藏本文，或把链接分享给同样关注市场结构的朋友。</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于“大a和韩日美不是一个档次”这个主题，读者最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            “大a和韩日美不是一个档次”是在贬低A股吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="inner">这句话更接近结构性描述，而不是价值判断。A股与韩日美市场在投资者结构、估值锚与产业重心上本就不同，用同一标尺比较容易出现误读。关键在于理解差异，而非简单排高低。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么A股的板块轮动看起来更快？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="inner">个人投资者交易占比相对较高、信息传播速度快、政策与产业主题密集，这三点共同加快了热点扩散与切换速度。轮动快意味着机会多，也意味着对节奏判断的要求更高。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            海外市场波动会怎样影响A股？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="inner">影响主要通过风险偏好与资金流向传导，但传导强度取决于国内政策与产业景气。很多时候，A股会在外部波动后走出独立节奏，这正是结构差异的体现。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            普通投资者应该怎么使用这种差异化视角？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="inner">先明确自己的持有周期与风险承受能力，再选择匹配的风格方向。把差异当作分析工具，而不是情绪出口，长期看更有助于形成稳定的观察方法。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p>本站围绕“大a和韩日美不是一个档次”这一主题，整理市场结构、资金节奏与产业叙事的观察笔记，帮助读者建立差异化的分析框架。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#diff">格局差异</a></li>
+          <li><a href="#compare">市场对照</a></li>
+          <li><a href="#insight">观察笔记</a></li>
+          <li><a href="#timeline">年度脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#insight">估值逻辑笔记</a></li>
+          <li><a href="#insight">资金节奏笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#" id="footerShare">分享本页</a></li>
+          <li><a href="#" id="footerReport">反馈问题</a></li>
+          <li><a href="#" id="footerSubmit">投递观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>大a和韩日美不是一个档次 · 市场格局观察</span>
+      <span>内容为观察与交流用途，不构成任何投资建议 · 2026</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <div id="modalExtra"></div>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"大a和韩日美不是一个档次",
+      "url":"https://example.com/",
+      "description":"围绕大a和韩日美不是一个档次这一主题，整理A股与韩日美市场的结构差异、估值逻辑与投资节奏观察。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"格局观市",
+      "url":"https://example.com/",
+      "description":"专注市场结构与资金节奏观察的内容品牌。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalExtra = document.getElementById('modalExtra');
+  var modalOk = document.getElementById('modalOk');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text, extraHtml){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalExtra.innerHTML = extraHtml || '';
+    modalMask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalExtra.innerHTML = '';
+  }
+  if(modalOk) modalOk.addEventListener('click', closeModal);
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalMask){
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask) closeModal();
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+    });
+  }
+
+  /* 笔记筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var notes = Array.prototype.slice.call(document.querySelectorAll('#noteList .article'));
+  var searchInput = document.getElementById('noteSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(note){
+      var cat = note.getAttribute('data-cat') || '';
+      var text = (note.getAttribute('data-text') || '') + ' ' + (note.textContent || '');
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchText = !q || text.toLowerCase().indexOf(q) !== -1;
+      if(matchCat && matchText){
+        note.style.display = '';
+        visible++;
+      } else {
+        note.style.display = 'none';
+      }
+    });
+    if(emptyHint) emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var count = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        count++;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的认可');
+      } else {
+        count--;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-count', String(count));
+      if(numEl) numEl.textContent = String(count);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  function currentUrl(){
+    try { return window.location.href; } catch(e){ return 'https://example.com/'; }
+  }
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = currentUrl();
+      var done = function(){ showToast('链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      } else {
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }catch(e){}
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      openModal('分享本页', '把这篇关于市场结构差异的观察分享给朋友。', '<p style="font-size:.86rem;color:#5b6b7b;margin:0;">复制页面链接：' + currentUrl() + '</p>');
+    });
+  }
+
+  /* 页脚互动 */
+  var footerShare = document.getElementById('footerShare');
+  var footerReport = document.getElementById('footerReport');
+  var footerSubmit = document.getElementById('footerSubmit');
+  if(footerShare){
+    footerShare.addEventListener('click', function(e){
+      e.preventDefault();
+      showToast('已生成分享提示，可复制页面链接');
+      fallbackCopy(currentUrl());
+    });
+  }
+  if(footerReport){
+    footerReport.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('反馈问题', '如果发现内容表述不准确，欢迎反馈，我们会尽快核查。', '');
+    });
+  }
+  if(footerSubmit){
+    footerSubmit.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('投递观察', '欢迎分享你关于市场结构差异的观察笔记，我们会筛选后整理发布。', '');
+    });
+  }
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          var oa = other.querySelector('.faq-a');
+          if(oq) oq.setAttribute('aria-expanded','false');
+          if(oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
